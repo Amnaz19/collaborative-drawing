@@ -1,0 +1,21 @@
+{
+  "name": "collaborative-drawing",
+  "version": "1.0.0",
+  "description": "Real-time collaborative drawing tool with dynamic brushes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["websocket", "drawing", "collaborative", "p5.js"],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=16.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "p5": "^1.7.0",
+    "ws": "^8.14.2"
+  }
+}
