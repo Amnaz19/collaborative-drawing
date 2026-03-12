@@ -78,9 +78,8 @@ function connectWebSocket() {
   ws.onclose = () => {
     console.log('Disconnected from server');
     updateConnectionStatus(false);
-    if (location.hostname === 'localhost') {
-      setTimeout(connectWebSocket, 3000);
-    }
+    // Reconnect logic for both localhost and production
+    setTimeout(connectWebSocket, 3000);
   };
   
   ws.onerror = (error) => {
